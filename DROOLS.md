@@ -21,7 +21,7 @@ It also bridges the gap between the Business and Technical teams by providing a 
 
 ```
 
-## Drools Basics
+## Drools Components
 1. **Facts**
 Facts represent the data that serves as input for rules. These are typically Java objects that are inserted into the Drools working memory, where they are evaluated against the rules.
 
@@ -53,3 +53,80 @@ The knowledge base is a repository for storing all the Drools resources, such as
 
 6. **Module**
 A module in Drools is a logical grouping that can hold multiple knowledge bases. Each knowledge base within a module can contain different sets of rules and sessions. Modules help in organizing and managing large sets of rules and resources, facilitating better modularity and scalability.
+
+## Architecture of Drools:
+
+![image](https://github.com/NeverGiveUp143/Drools/assets/112794374/3bfcf828-5354-4138-8459-f55f2d8d4916)
+
+Here is the working system of Drools architecture:
+
+Step 1) The rules are loaded into Rule Base, which are available all the times.
+
+Step 2) Facts are asserted into the Working Memory where they may then be modified or retracted.
+
+Step 3) The process of matching the new or existing facts against production rules is called pattern matching, which is performed by the Rule engine.
+
+Step 4) The agenda allows you to manage the execution order of the conflicting rules with the help of a conflict resolution strategy.
+
+## Project Structure:
+Drools Project Structure
+
+    project_root/
+        pom.xml        # Maven project configuration file
+        src/
+            main/
+                java/       # Java source code for rule classes
+                resources/  # Optional resources directory
+                rules/      # Drools rule files (.drl extension)
+            test/
+                java/       # Java source code for tests
+                resources/  # Optional resources directory
+        META-INF/
+            kmodule.xml  # Optional KIE project configuration (Knowledge Base and KieSessions)
+
+## Configuring the Project
+      
+   ### 1.pom.xml
+```
+  <dependencies>
+    <dependency>
+        <groupId>org.kie</groupId>
+        <artifactId>kie-api</artifactId>
+        <version>7.57.0.Final</version>
+    </dependency>
+    <dependency>
+        <groupId>org.drools</groupId>
+        <artifactId>drools-core</artifactId>
+        <version>7.57.0.Final</version>
+    </dependency>
+    <dependency>
+        <groupId>org.drools</groupId>
+        <artifactId>drools-compiler</artifactId>
+        <version>7.57.0.Final</version>
+    </dependency>
+    <!-- Add other dependencies as needed -->
+</dependencies>
+
+```
+### 2.kmodule.xml
+```
+<kmodule xmlns="http://www.drools.org/xsd/kmodule">
+    <kbase name="rulesKBase" packages="rules">
+        <ksession name="rulesKSession"/>
+    </kbase>
+</kmodule>
+
+```
+### 3.SampleRule.drl
+```
+package rules
+
+rule "Sample Rule"
+when
+    Fact(attribute == "value")
+then
+    // Actions to perform
+end
+
+```
+
