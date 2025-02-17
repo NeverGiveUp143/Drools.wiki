@@ -56,7 +56,7 @@ and run the application. Below is the Output
 
 Below is the GitHub link to code
 
- https://github.com/NeverGiveUp143/Drools/tree/Sample-Drool-Application/SampleProject 
+https://github.com/NeverGiveUp143/Drools/tree/WorkingExample/SampleProject 
 
 
 
