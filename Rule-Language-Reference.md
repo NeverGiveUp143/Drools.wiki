@@ -85,6 +85,26 @@ Here in below example the rule with highest Salience value got executed first an
 Salience is a useful in Drools for controlling the execution order of rules, ensuring that certain rules are given priority over others based on their salience values. It helps in managing complex rule engines where the firing sequence impacts the overall logic and system behavior.
 
 
+### **no-loop**
+
+In Drools, the **no-loop** attribute is used to prevent a rule from firing repeatedly if it modifies the facts that trigger the rule in the first place. It is a way to avoid an infinite loop or redundant rule executions that might arise when a rule causes changes to the data, which then causes the same rule to be fired again.
+
+**Use Case of no-loop:**
+When a rule fires and modifies a fact (for example, by updating a fact’s properties), that fact could trigger the same rule again, leading to a loop or repeated execution. The no-loop attribute ensures that once a rule fires, it won't fire again due to the same fact being modified by that rule.
+
+**How it works:**
+When the no-loop attribute is set to true for a rule, Drools will prevent that rule from firing again for the same fact, even if the fact is modified by the rule itself. Essentially, it ensures that a fact’s update won’t trigger the same rule.
+
+**Example:**
+Here in below example we are updating the fact property which resulted in turn triggering the same rule infinitely.
+
+![image](https://github.com/user-attachments/assets/5c00607c-5915-414b-9e6b-2a7e08145081)
+
+Here, We used no-loop attribute to eliminate infinite execution of the same rule again and again
+
+![image](https://github.com/user-attachments/assets/9f8ceea8-ec6f-4d8a-8f3f-6b8e410dc598)
+
+
 
 Sample Drools Application 
 
