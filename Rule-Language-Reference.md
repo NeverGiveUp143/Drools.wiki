@@ -51,13 +51,39 @@ Rule attributes modify rule behavior.
 
 ![image](https://github.com/user-attachments/assets/a5ac056d-383e-45fa-991b-3de10a64ca2b)
 
-**Salience** is a useful in Drools for controlling the execution order of rules, ensuring that certain rules are given priority over others based on their salience values. It helps in managing complex rule engines where the firing sequence impacts the overall logic and system behavior.
+### **Salience**
+
+In Drools, **salience** is used to determine the order in which rules are fired when multiple rules could potentially be triggered in response to the same set of facts. Salience is essentially a priority mechanism that helps control the firing sequence.
+
+**1.Rule Prioritization:**
+
+     * Salience is particularly useful when you want certain rules to have higher priority than others. By assigning a salience value to each rule, 
+       you can influence which rule is executed first when multiple rules match the same facts.
+     * Rules with a higher salience value will be fired first. If two rules have the same salience value, the order in which they are declared in the           
+       rule file will decide the firing order (unless other conditions like activation-group or no-loop are involved).
+
+**2.Conflict Resolution:**
+
+     * When multiple rules are eligible to fire and there is a conflict, Drools uses the salience value to resolve the conflict. Higher salience values 
+       have priority over lower ones.
+     * For example, if you have multiple rules that handle different stages of an order process (e.g., "OrderReceived", "OrderProcessed"), you might 
+       assign higher salience to the rule that should fire first in the order processing lifecycle.
+
+**3.Prevents Unnecessary Rule Firing:**
+
+     * Sometimes, you may have a rule that should only fire if it’s the last rule to execute. In such cases, you can assign it a low salience (negative 
+       or zero value) so it fires later than rules with higher salience.
+     * This can be useful in scenarios like updating a status or performing a final action when all other related actions have been completed.
 
 Here in below example the rule with highest Salience value got executed first and the rule with the lowest Salience value got executed last
 
 ![image](https://github.com/user-attachments/assets/5b83c275-75b1-44cc-9c0a-3da3a69a296c)
 
 ![image](https://github.com/user-attachments/assets/cbf9dcfa-3da2-4b04-ad4d-0e4399bdab9d)
+
+**Summary:**
+Salience is a useful in Drools for controlling the execution order of rules, ensuring that certain rules are given priority over others based on their salience values. It helps in managing complex rule engines where the firing sequence impacts the overall logic and system behavior.
+
 
 
 Sample Drools Application 
