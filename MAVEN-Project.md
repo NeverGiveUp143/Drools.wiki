@@ -24,10 +24,10 @@ After choosing the archetype we will click on Next and it will ask for the detai
 
 **Artifact Id** – It’s basically the project name.
 
-![image](https://github.com/NeverGiveUp143/Drools/assets/112794374/f56e4b51-6a1b-4179-8637-b91c6398f8cd)
+![image](https://github.com/user-attachments/assets/9deadc35-2c39-4d19-bf64-570b6a0e1c72)
 
 After adding all these details we need to click on the Finish button. Maven will start creating your project and after a few seconds, your project will be created.
 
-![image](https://github.com/NeverGiveUp143/Drools/assets/112794374/3487025d-7014-4af4-95b1-d41734b9da92)
+![image](https://github.com/user-attachments/assets/f30190b2-658f-470f-8f26-22055889ba63)
 
 
