@@ -32,6 +32,27 @@ rule "rule2 name"
 end
 
 ```
+
+## 1. Rule Structure
+A rule consists of:
+
+* rule "Rule Name" → Defines the rule name.
+* when → The conditions (LHS - Left Hand Side).
+* then → The actions (RHS - Right Hand Side).
+* end → Marks the end of a rule.
+
+**Example:**
+
+![image](https://github.com/user-attachments/assets/37572a1b-c8dd-4045-a54f-35902b13f359)
+
+## 2. Rule Attributes
+
+Rule attributes modify rule behavior.
+
+![image](https://github.com/user-attachments/assets/a5ac056d-383e-45fa-991b-3de10a64ca2b)
+
+
+
 Sample Drools Application 
 
 https://github.com/NeverGiveUp143/Drools/tree/main/Drools-Sample-Drool-Application/Order
