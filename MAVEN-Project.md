@@ -16,7 +16,7 @@ After setting Workspace location according to our choice. We will click on Next 
 ### Step 2: Setting Up Archetype
 In this step, we will setup the archetype for our maven project. Archetype is a templating toolkit. It provides a templating solution for your project and helps to create a sample project structure that you can extend based on your business requirements. For this tutorial, we will use the maven-archetype-j2ee-simple archetype for our project.
 
-![image](https://github.com/NeverGiveUp143/Drools/assets/112794374/b1ec7efd-9e92-4ae7-ad76-c4bf6ab4adae)
+![image](https://github.com/user-attachments/assets/8b601efa-4bb3-47fa-9ced-9f719130f670)
 
 After choosing the archetype we will click on Next and it will ask for the details like Group Id, Artifact Id, and Package information.
 
