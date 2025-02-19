@@ -104,6 +104,29 @@ Here, We used no-loop attribute to eliminate infinite execution of the same rule
 
 ![image](https://github.com/user-attachments/assets/9f8ceea8-ec6f-4d8a-8f3f-6b8e410dc598)
 
+### **Agenda-group**
+
+The **agenda-group** feature in Drools allows you to group rules into logical sets and control their execution order. This is useful when you have multiple rules but want to ensure a specific order of execution.
+
+**How agenda-group Works**
+
+      * Rules with the same agenda-group name are grouped together.
+      * When rules are inserted into the working memory, they will not fire automatically unless their agenda group is explicitly activated.
+
+**Example:** 
+In Below DRL file we have two agenda-group's 
+
+![image](https://github.com/user-attachments/assets/d40f5c38-4544-4d07-bb12-86749054a118)
+
+Here we are setting agenda-group to "Discount" in the below code.
+
+![image](https://github.com/user-attachments/assets/f5105489-db88-475d-86eb-f6071644bb79)
+
+when we set agenda-group to "No-Discount" below is the output.
+
+![image](https://github.com/user-attachments/assets/d7874852-5c9d-478e-88d2-679f44646cee)
+
+
 
 
 Sample Drools Application 
