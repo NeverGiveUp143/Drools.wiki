@@ -187,12 +187,31 @@ After using activation-group attribute
 ![image](https://github.com/user-attachments/assets/a1cb1b5f-e472-4564-b97a-59a4896ecc39)
 
 
-**date-effective** and **date-expires**
+### **date-effective** and **date-expires**
 
 ![image](https://github.com/user-attachments/assets/e93e44d8-e5d8-44dc-a49d-fbf800d918c9)
 
 
 ![image](https://github.com/user-attachments/assets/b5abcb12-c62d-43ed-8f98-321f082ec0b7)
+
+
+**3. Fact Insertion & Modification**
+
+![image](https://github.com/user-attachments/assets/c285d77e-f275-48bd-b091-0388a795b429)
+
+**Insert**
+
+![image](https://github.com/user-attachments/assets/ddddb649-4a08-47d4-b15a-3ce7cf4f5eb9)
+
+
+**Modify**
+
+![image](https://github.com/user-attachments/assets/a2122c81-7def-455d-a198-e0c6ed355605)
+
+
+**Retract**
+
+![image](https://github.com/user-attachments/assets/d989359f-ef28-4c33-a447-d5b7040d9754)
 
 
 
