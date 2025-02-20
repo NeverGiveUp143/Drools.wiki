@@ -126,7 +126,37 @@ when we set agenda-group to "No-Discount" below is the output.
 
 ![image](https://github.com/user-attachments/assets/d7874852-5c9d-478e-88d2-679f44646cee)
 
+### **lock-on-active**
 
+**lock-on-active** is a rule attribute in Drools that prevents a rule from reactivating while its agenda group is active, even if facts are updated.
+
+**When to Use lock-on-active?**
+
+    * Prevents infinite loops when a rule modifies a fact and updates it.
+    * Ensures a rule fires only once per agenda-group activation, even if updates occur.
+    * Useful in decision-based rule executions, where rules should execute only once.
+
+**How lock-on-active Works?**
+
+    * When a rule with lock-on-active is activated in an agenda-group, it fires only once while the agenda group is in focus.
+    * Even if the rule updates a fact (using update($fact)), it won't re-fire until the agenda group loses and regains focus.
+
+**Example:**
+Here in below example the rules are firing infinitely.
+![image](https://github.com/user-attachments/assets/3fb3456e-8dfa-477d-b22f-5c08c4f0d136)
+
+even after using **no-loop** attribute the rules are still continuing to fire infinitely because the no-loop attribute handles infinite execution of rules when no agenda group is focused but in below example we are setting agenda group as a result the no-loop attribute unable to handle the infinite loop execution of rule firing.
+
+![image](https://github.com/user-attachments/assets/91f66423-23a8-4b48-ad35-9c3f35ad21bc)
+
+
+After using **lock-on-active** attribute the rules stopped re-firing again and again.
+
+![image](https://github.com/user-attachments/assets/1bba03f3-8e5d-43e7-bf1d-7ab581ceefd1)
+
+Why Use Both lock-on-active and no-loop?
+
+![image](https://github.com/user-attachments/assets/c9ae6f45-9e51-4104-bb4d-c9a775b0a17f)
 
 
 Sample Drools Application 
