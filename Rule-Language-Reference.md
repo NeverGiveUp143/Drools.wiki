@@ -215,6 +215,24 @@ After using activation-group attribute
 
 
 
+
+### **4. Conditional Operators**
+
+![image](https://github.com/user-attachments/assets/f6315486-8fcd-464e-8183-3fe4bd6b889f)
+
+
+### **5. Logical Operators**
+
+![image](https://github.com/user-attachments/assets/2fa9fa6e-4527-466d-92e2-e13f06430e80)
+
+
+
+
+
+
+
+
+
 Sample Drools Application 
 
 https://github.com/NeverGiveUp143/Drools/tree/main/Drools-Sample-Drool-Application/Order
