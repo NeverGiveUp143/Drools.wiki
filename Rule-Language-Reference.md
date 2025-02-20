@@ -226,7 +226,9 @@ After using activation-group attribute
 ![image](https://github.com/user-attachments/assets/2fa9fa6e-4527-466d-92e2-e13f06430e80)
 
 
+### **6.Accumulators**
 
+![image](https://github.com/user-attachments/assets/f29e67da-71d4-407d-b921-3a51b08306de)
 
 
 
