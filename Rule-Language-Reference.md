@@ -159,6 +159,43 @@ Why Use Both lock-on-active and no-loop?
 ![image](https://github.com/user-attachments/assets/c9ae6f45-9e51-4104-bb4d-c9a775b0a17f)
 
 
+### **activation-group**
+
+The **activation-group** attribute ensures that only one rule fires within a group of rules, even if multiple rules match the conditions.
+
+🚀 **Summary**
+
+✅ activation-group prevents multiple rules from firing if they belong to the same group.
+
+✅ Only the highest-priority rule (salience) fires.
+
+✅ Useful for exclusive conditions, like selecting only one rule.
+
+
+✅ Key Differences: activation-group vs agenda-group
+
+![image](https://github.com/user-attachments/assets/48e8c4d5-b62e-40d0-a625-259118d05b5d)
+
+**Example:**
+Without using activation-group attribute
+
+![image](https://github.com/user-attachments/assets/cb9e7273-2218-41f8-ae75-7901df09aaa5)
+
+
+After using activation-group attribute
+
+![image](https://github.com/user-attachments/assets/a1cb1b5f-e472-4564-b97a-59a4896ecc39)
+
+
+**date-effective** and **date-expires**
+
+![image](https://github.com/user-attachments/assets/e93e44d8-e5d8-44dc-a49d-fbf800d918c9)
+
+
+![image](https://github.com/user-attachments/assets/b5abcb12-c62d-43ed-8f98-321f082ec0b7)
+
+
+
 Sample Drools Application 
 
 https://github.com/NeverGiveUp143/Drools/tree/main/Drools-Sample-Drool-Application/Order
