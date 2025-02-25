@@ -263,6 +263,36 @@ Used in Drools Flow for process-driven rule execution.
 _reference Link:_ https://nheron.gitbooks.io/droolsonboarding/content/gettingStarted/lesson_4__ruleflow.html
 
 
+### **11. Declaring Custom Types (Pojo Alternative)**
+
+![image](https://github.com/user-attachments/assets/47c1eef5-657a-4c79-8f96-f2c65fb30f0b)
+
+
+### **12. Timers & Schedulers**
+
+![image](https://github.com/user-attachments/assets/b1b777cb-e5ff-4ba6-a834-5b8c33ec3525)
+
+
+![image](https://github.com/user-attachments/assets/b5ae5801-2396-43f4-b98c-fac4322a6897)
+
+
+### **13. Using Functions**
+
+![image](https://github.com/user-attachments/assets/6f34ef8d-c872-46ff-bf4b-0ffa0db79f06)
+
+
+### **14. Using Metadata Annotations**
+
+![image](https://github.com/user-attachments/assets/2d192d45-46b0-4d0e-87cc-f98660839e7c)
+
+
+### **15. Using Decision Tables**
+
+![image](https://github.com/user-attachments/assets/cece21ba-b14c-4596-af35-cf497a3a6b79)
+
+
+
+
 Sample Drools Application 
 
 https://github.com/NeverGiveUp143/Drools/tree/main/Drools-Sample-Drool-Application/Order
