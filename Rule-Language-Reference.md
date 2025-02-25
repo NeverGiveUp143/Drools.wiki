@@ -215,7 +215,6 @@ After using activation-group attribute
 
 
 
-
 ### **4. Conditional Operators**
 
 ![image](https://github.com/user-attachments/assets/f6315486-8fcd-464e-8183-3fe4bd6b889f)
@@ -233,8 +232,35 @@ After using activation-group attribute
 
 ![image](https://github.com/user-attachments/assets/16c70d72-00fe-4d33-bdd9-495cbef3205d)
 
+### **7. Global Variables**
+
+Global allow external objects (like services or logs) to be accessed in rules.
+
+![image](https://github.com/user-attachments/assets/38a4937a-60c1-4c38-bf89-81de75b1a365)
 
 
+### ** 8. Queries**
+
+Queries extract information from the working memory.
+
+![image](https://github.com/user-attachments/assets/5d6742aa-5deb-4412-bbfe-e6b6ff9be661)
+
+
+### **9. Agenda Groups**
+
+Controls rule execution order by grouping rules.
+
+![image](https://github.com/user-attachments/assets/00093b5e-6fb4-498a-9e4f-224c90cd57ce)
+
+
+### ** 10. Rule Flow Groups**
+
+Used in Drools Flow for process-driven rule execution.
+
+![image](https://github.com/user-attachments/assets/c438cd82-3d01-40f6-ae0e-0cbd74199b9a)
+
+
+_reference Link:_ https://nheron.gitbooks.io/droolsonboarding/content/gettingStarted/lesson_4__ruleflow.html
 
 
 Sample Drools Application 
