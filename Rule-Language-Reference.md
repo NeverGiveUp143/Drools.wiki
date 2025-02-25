@@ -239,7 +239,7 @@ Global allow external objects (like services or logs) to be accessed in rules.
 ![image](https://github.com/user-attachments/assets/38a4937a-60c1-4c38-bf89-81de75b1a365)
 
 
-### ** 8. Queries**
+### **8. Queries**
 
 Queries extract information from the working memory.
 
@@ -253,7 +253,7 @@ Controls rule execution order by grouping rules.
 ![image](https://github.com/user-attachments/assets/00093b5e-6fb4-498a-9e4f-224c90cd57ce)
 
 
-### ** 10. Rule Flow Groups**
+### **10. Rule Flow Groups**
 
 Used in Drools Flow for process-driven rule execution.
 
